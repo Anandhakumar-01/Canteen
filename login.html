@@ -1,0 +1,61 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canteen Login</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+
+        .container {
+            width: 350px;
+            margin: 50px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+
+        input {
+            width: 100%;
+            padding: 8px;
+            margin: 8px 0;
+            box-sizing: border-box;
+        }
+
+        input[type=submit] {
+            background: #24577a;
+            color: white;
+            border: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h2>Canteen Login</h2>
+
+    <form action="LoginServlet" method="post">
+
+        Username:
+        <input type="text" name="username" required>
+
+        Password:
+        <input type="password" name="password" required>
+
+        <input type="submit" value="Login">
+
+    </form>
+
+    <p>New User?
+        <a href="signup.html">Sign Up</a>
+    </p>
+
+</div>
+
+</body>
+</html>
