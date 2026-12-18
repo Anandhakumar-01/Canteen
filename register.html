@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Canteen Order Registration</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #f2f2f2;
+        }
+        .container {
+            width: 400px;
+            margin: 30px auto;
+            padding: 20px;
+            background: white;
+            border-radius: 8px;
+        }
+        input, select, textarea {
+            width: 100%;
+            padding: 8px;
+            margin: 7px 0;
+            box-sizing: border-box;
+        }
+        input[type=radio], input[type=checkbox] {
+            width: auto;
+        }
+        input[type=submit] {
+            background: #24577a;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+<div class="container">
+
+    <h2>Canteen Order Registration</h2>
+
+    <form action="RegisterServlet" method="post">
+
+        Customer Name:
+        <input type="text" name="customerName" required>
+
+        Register Number:
+        <input type="text" name="regNo"
+               pattern="[0-9A-Za-z]+" required>
+
+        Email:
+        <input type="email" name="email" required>
+
+        Food Item:
+        <select name="item" required>
+            <option value="">Select Item</option>
+            <option value="Idly">Idly</option>
+            <option value="Dosa">Dosa</option>
+            <option value="Meals">Meals</option>
+            <option value="Biriyani">Biriyani</option>
+            <option value="Fried Rice">Fried Rice</option>
+        </select>
+
+        Quantity:
+        <input type="number" name="quantity" min="1" required>
+
+        Payment Mode:<br>
+        <input type="radio" name="payment" value="Cash" required> Cash
+        <input type="radio" name="payment" value="UPI"> UPI
+        <input type="radio" name="payment" value="Card"> Card
+
+        <br><br>
+
+        Add-ons:<br>
+        <input type="checkbox" name="addons" value="Juice"> Juice
+        <input type="checkbox" name="addons" value="Ice Cream"> Ice Cream
+        <input type="checkbox" name="addons" value="Extra Salad"> Extra Salad
+
+        <br><br>
+
+        Special Instructions:
+        <textarea name="instructions"></textarea>
+
+        <input type="submit" value="Place Order">
+
+    </form>
+</div>
+</body>
+</html>
